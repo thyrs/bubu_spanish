@@ -7,7 +7,7 @@ at, after, for, from, in, on, to, with
 
 ```
 Estoy en la escuela. 
-Estoi en la escuela. 
+Estoi en la eskwela. 
 I am at school.
 ```
 
@@ -43,7 +43,7 @@ Thank you for your help.
 
 ```
 Soy de España. 
-Soy de España. 
+Soy de Espanya. 
 I am from Spain.
 ```
 
@@ -112,7 +112,7 @@ This book is for you
 
 ```
 Vengo **desde** lejos.
-Vengo **desde** lejos.
+Vengo **desde** lehos.
 I come from far away
 ```
 
@@ -124,7 +124,7 @@ She lives in Paris
 
 ```
 El cuadro está **sobre** la pared.
-El cuadro está **sobre** la pared.
+El kwadro está **sobre** la pared.
 The painting is on the wall
 ```
 

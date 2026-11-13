@@ -7,17 +7,17 @@
 - [x] [Numbers 1-100](<numbers 1-100.md>): 
 - [ ] [Numbers_100-1M:](Numbers_100-1M.md)
 - [x] [Demonstratives](demostrtives.md):
-- [>>>] [verb To be](Verb_to_be.md)  
+- [x] [verb To be](Verb_to_be.md)  
 - [x] [pronouns](Pronouns.md): i, you , she, he, we, you
 - [x] [regular verbs](<common verbs ar er ir.md>): 
-- [>>>] [Accentos](acentos.md)
+- [x] [Accentos](acentos.md)
 - [ ] Substantives: 
-    - [ ] [Nature:](Nature.md)
+    - [>>>] [Nature:](Nature.md)
     - [ ] [Business:](Business.md) 
     - [ ] [Travel:](Travel.md) 
     - [ ] [Objects: ](Object.md)
     - [x] [Food](food.md)
-    - [ ] [House:](House.md) 
+    - [>>>] [House:](House.md) 
     - [x] [days of the week.md](days_of_the_week.md)
     - [x] [Colors](<colors done.md>)
     - [x] [Body:](Body.md)
@@ -27,22 +27,22 @@
     - [ ] [Clothes: ](Clothes.md)
     - [ ] [Transportation: ](Transportation.md)
     - [ ] [Technology:](Technology.md)
-    - [>>>] [Jobs:](Jobs.md)
+    - [x] [Jobs:](Jobs.md)
     - [ ] [family:](family.md) 
-    - [ ] [Feelings:](Feelings.md)
+    - [>>>] [Feelings:](Feelings.md)
     - [ ] [Flavors: ](Flavors.md)
     - [ ] [Sports:](Sports.md)
     - [x] [Medical terms and diseases:](Medical_terms_and_diseases.md)
     - [ ] [Profanity: ](Profanity.md)
 - [x] [Time_and_clock](Time_and_clock.md): 
-- [>>>] [Prepositions](Prepositions.md): 
+- [x] [Prepositions](Prepositions.md): 
 - [ ] [Simple_Past:](Simple_Past.md)
 - [ ] [Simple_Future:](Simple_Future.md)
 - [ ] [Modifiers: ](Modifiers.md)
 - [ ] [Conjunctions: and, or, if, but, so, that](Conjunctions.md)
 - [x] [Possessives](possessives.md): my, your, their
 - [>>>] [Reflexive and Object](Reflexive_and_Object.md)
-- [>>>] [Interrogative Pronouns](Interrogative_Pronouns.md)
+- [x] [Interrogative Pronouns](Interrogative_Pronouns.md)
 - [ ] [Interjections: hello, goodbye, oh!](Interjections.md)
 - [ ] [Articles: the](Articles.md)
 - [ ] [Verbs (and auxiliaries):](Verbs.md) 
