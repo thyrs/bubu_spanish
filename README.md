@@ -41,11 +41,30 @@
 - [ ] [Modifiers: ](Modifiers.md)
 - [ ] [Conjunctions: and, or, if, but, so, that](Conjunctions.md)
 - [x] [Possessives](possessives.md): my, your, their
-- [>>>] [Reflexive and Object](Reflexive_and_Object.md)
+- [x] [Reflexive and Object](Reflexive_and_Object.md)
 - [x] [Interrogative Pronouns](Interrogative_Pronouns.md)
 - [ ] [Interjections: hello, goodbye, oh!](Interjections.md)
 - [ ] [Articles: the](Articles.md)
 - [ ] [Verbs (and auxiliaries):](Verbs.md) 
+
+
+---
+Mising
+
+Irregular Verbs
+Imperative / Commands
+Conditionals
+Comparatives & Superlatives
+
+Present Progressive
+Quantifiers
+Exclamations
+
+Subjunctive (basic)
+Numbers as Ordinals
+Passive Voice
+Reported Speech
+
 
 ## [x] Module 1 pronunciation
 
@@ -58,11 +77,4 @@
 - [x] [Letter_Ny](pronunciation/Letter_Ny.md)
 - [x] [Letter_Q](pronunciation/Letter_Q.md)
 - [x] [Letter_S](pronunciation/Letter_S.md)
-- [x] [Letter_T](pronunciation/Letter_T.md)
-- [x] [Letter_W](pronunciation/Letter_W.md)
-- [x] [Letter_X](pronunciation/Letter_X.md)
-- [x] [Lettter_J](pronunciation/Lettter_J.md)
-- [x] [Lettter_R](pronunciation/Lettter_R.md)
-
-
-
+- [
