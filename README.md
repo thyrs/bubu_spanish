@@ -77,4 +77,11 @@ Reported Speech
 - [x] [Letter_Ny](pronunciation/Letter_Ny.md)
 - [x] [Letter_Q](pronunciation/Letter_Q.md)
 - [x] [Letter_S](pronunciation/Letter_S.md)
-- [
+- [x] [Letter_T](pronunciation/Letter_T.md)
+- [x] [Letter_W](pronunciation/Letter_W.md)
+- [x] [Letter_X](pronunciation/Letter_X.md)
+- [x] [Letter_J](pronunciation/Letter_J.md)
+- [x] [Letter_R](pronunciation/Letter_R.md)
+
+
+
