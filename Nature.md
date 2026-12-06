@@ -39,7 +39,7 @@ shadow / shade
 
 ```
 cielo
-sje-lo
+sie-lo
 sky
 ```
 
@@ -51,19 +51,19 @@ cloud
 
 ```
 viento
-bjen-to
+bien-to
 wind
 ```
 
 ```
 lluvia
-jju-bja
+jju-bia
 rain
 ```
 
 ```
 tierra
-tje-rra
+tie-rra
 earth / ground / soil
 ```
 
@@ -77,31 +77,31 @@ earth / ground / soil
 
 ```
 Hay fuego
-ay fwe-go
+ai fwe-go
 There is fire
 ```
 
 ```
 Hay mucha luz
-ay mu-cha lus
+ai mu-cha lus
 There is a lot of light
 ```
 
 ```
 Hay mucho calor
-ay mu-cho ka-lor
+ai mu-cho ka-lor
 There is a lot of heat
 ```
 
 ```
 Hay nubes en el cielo
-ay nu-bes en el sje-lo
+ai nu-bes en el sie-lo
 There are clouds in the sky
 ```
 
 ```
 Hay mucho viento
-ay mu-cho bjen-to
+ai mu-cho bien-to
 There is a lot of wind
 ```
 
@@ -129,7 +129,7 @@ The light is beautiful
 
 ```
 El cielo es azul
-el sje-lo es a-sul
+el sie-lo es a-sul
 The sky is blue
 ```
 
@@ -288,7 +288,7 @@ Tierra: Rich red soil - you will see it! 🌱
 
 ```
 Hay mucho sol
-ay mu-cho sol
+ai mu-cho sol
 There is a lot of sun
 ```
 
@@ -312,7 +312,7 @@ The fire is dangerous
 
 ```
 Hay mucha lluvia
-ay mu-cha jju-bja
+ai mu-cha jju-bia
 There is a lot of rain
 ```
 
