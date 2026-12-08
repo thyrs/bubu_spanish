@@ -12,7 +12,7 @@
 - [x] [regular verbs](<common verbs ar er ir.md>): 
 - [x] [Accentos](acentos.md)
 - [ ] Substantives: 
-    - [>>>] [Nature:](Nature.md)
+    - [x] [Nature:](Nature.md)
     - [ ] [Business:](Business.md) 
     - [ ] [Travel:](Travel.md) 
     - [ ] [Objects: ](Object.md)
@@ -29,16 +29,16 @@
     - [ ] [Technology:](Technology.md)
     - [x] [Jobs:](Jobs.md)
     - [ ] [family:](family.md) 
-    - [>>>] [Feelings:](Feelings.md)
+    - [x] [Feelings:](Feelings.md)
     - [ ] [Flavors: ](Flavors.md)
     - [ ] [Sports:](Sports.md)
     - [x] [Medical terms and diseases:](Medical_terms_and_diseases.md)
     - [ ] [Profanity: ](Profanity.md)
 - [x] [Time_and_clock](Time_and_clock.md): 
 - [x] [Prepositions](Prepositions.md): 
-- [ ] [Simple_Past:](Simple_Past.md)
-- [ ] [Simple_Future:](Simple_Future.md)
-- [ ] [Modifiers: ](Modifiers.md)
+- [>>] [Simple_Past:](Simple_Past.md)
+- [>>] [Simple_Future:](Simple_Future.md)
+- [>>] [Modifiers: ](Modifiers.md)
 - [ ] [Conjunctions: and, or, if, but, so, that](Conjunctions.md)
 - [x] [Possessives](possessives.md): my, your, their
 - [x] [Reflexive and Object](Reflexive_and_Object.md)
