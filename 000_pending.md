@@ -1,5 +1,0 @@
-
-
-
-pasado perfecto
-futuro gerundio

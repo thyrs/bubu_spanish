@@ -1,87 +1,38 @@
 # bubu_spanish
 
-<!-- https://github.com/thyrs/bubu_spanish -->
+Short, practical Spanish lessons for an English and Chewa speaker who is getting ready to **live and work in Costa Rica**.
 
+## 👉 Start here: [Lesson menu](000_menu.md)
 
-## Module 2 grammar and vocabulary
-- [x] [Numbers 1-100](<numbers 1-100.md>): 
-- [ ] [Numbers_100-1M:](Numbers_100-1M.md)
-- [x] [Demonstratives](demostrtives.md):
-- [x] [verb To be](Verb_to_be.md)  
-- [x] [pronouns](Pronouns.md): i, you , she, he, we, you
-- [x] [regular verbs](<common verbs ar er ir.md>): 
-- [x] [Accentos](acentos.md)
-- [ ] Substantives: 
-    - [x] [Nature:](Nature.md)
-    - [ ] [Business:](Business.md) 
-    - [ ] [Travel:](Travel.md) 
-    - [ ] [Objects: ](Object.md)
-    - [x] [Food](food.md)
-    - [>>>] [House:](House.md) 
-    - [x] [days of the week.md](days_of_the_week.md)
-    - [x] [Colors](<colors done.md>)
-    - [x] [Body:](Body.md)
-    - [x] [Animals](animals.md)
-    - [x] [kitchen](kitcken.md)
-    - [x] [People](people.md)
-    - [ ] [Clothes: ](Clothes.md)
-    - [ ] [Transportation: ](Transportation.md)
-    - [ ] [Technology:](Technology.md)
-    - [x] [Jobs:](Jobs.md)
-    - [ ] [family:](family.md) 
-    - [x] [Feelings:](Feelings.md)
-    - [ ] [Flavors: ](Flavors.md)
-    - [ ] [Sports:](Sports.md)
-    - [x] [Medical terms and diseases:](Medical_terms_and_diseases.md)
-    - [ ] [Profanity: ](Profanity.md)
-- [x] [Time_and_clock](Time_and_clock.md): 
-- [x] [Prepositions](Prepositions.md): 
-- [>>] [Simple_Past:](Simple_Past.md)
-- [>>] [Simple_Future:](Simple_Future.md)
-- [>>] [Modifiers: ](Modifiers.md)
-- [ ] [Conjunctions: and, or, if, but, so, that](Conjunctions.md)
-- [x] [Possessives](possessives.md): my, your, their
-- [x] [Reflexive and Object](Reflexive_and_Object.md)
-- [x] [Interrogative Pronouns](Interrogative_Pronouns.md)
-- [ ] [Interjections: hello, goodbye, oh!](Interjections.md)
-- [ ] [Articles: the](Articles.md)
-- [ ] [Verbs (and auxiliaries):](Verbs.md) 
+## How the lessons work
 
+Each word or phrase is shown in 3 lines:
 
----
-Mising
+```
+yo como pan
+jjo ko-mo pan
+I eat bread
+```
 
-Irregular Verbs
-Imperative / Commands
-Conditionals
-Comparatives & Superlatives
+1. **Spanish**: how it is written
+2. **Pronunciation**: written the way a Chewa speaker would read it
+3. **English**: what it means
 
-Present Progressive
-Quantifiers
-Exclamations
+Lessons focus on vocabulary and whole phrases you can use at work, with exercises and answers at the end.
 
-Subjunctive (basic)
-Numbers as Ordinals
-Passive Voice
-Reported Speech
+## What's in the repo
 
+| File / folder                      | What it is                                         |
+| ---------------------------------- | -------------------------------------------------- |
+| [000_menu.md](000_menu.md)         | Course index and progress                          |
+| [000_pending.md](000_pending.md)   | Topics waiting to be shared or written             |
+| [000_reading.md](000_reading.md)   | Reading practice (songs and texts)                 |
+| [.claude/CLAUDE.md](.claude/CLAUDE.md) | Instructions Claude follows to write lessons |
+| [pronunciation/](pronunciation/)   | Module 1: Spanish letters and their sounds         |
+| `*.md`                             | Module 2: grammar and vocabulary lessons           |
 
-## [x] Module 1 pronunciation
+## Progress markers
 
-- [x] [Letter_B_vs_V](pronunciation/Letter_B_vs_V.md)
-- [x] [Letter_C](pronunciation/Letter_C.md)
-- [x] [Letter_D](pronunciation/Letter_D.md)
-- [x] [Letter_G](pronunciation/Letter_G.md)
-- [x] [Letter_H](pronunciation/Letter_H.md)
-- [x] [Letter_LL](pronunciation/Letter_LL.md)
-- [x] [Letter_Ny](pronunciation/Letter_Ny.md)
-- [x] [Letter_Q](pronunciation/Letter_Q.md)
-- [x] [Letter_S](pronunciation/Letter_S.md)
-- [x] [Letter_T](pronunciation/Letter_T.md)
-- [x] [Letter_W](pronunciation/Letter_W.md)
-- [x] [Letter_X](pronunciation/Letter_X.md)
-- [x] [Letter_J](pronunciation/Letter_J.md)
-- [x] [Letter_R](pronunciation/Letter_R.md)
-
-
-
+- `[x]` done
+- `[>>]` next lesson to share with the student
+- `[ ]` not started yet

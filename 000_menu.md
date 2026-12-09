@@ -1,15 +1,12 @@
 # bubu_spanish
 
-<!-- https://github.com/thyrs/bubu_spanish -->
-
-
 ## Module 2 grammar and vocabulary
-- [x] [Numbers 1-100](<numbers 1-100.md>): 
+- [x] [Numbers 1-100](Numbers_1-100.md): 
 - [ ] [Numbers_100-1M:](Numbers_100-1M.md)
-- [x] [Demonstratives](demostrtives.md):
+- [x] [Demonstratives](Demonstratives.md):
 - [x] [verb To be](Verb_to_be.md)  
 - [x] [pronouns](Pronouns.md): i, you , she, he, we, you
-- [x] [regular verbs](<common verbs ar er ir.md>): 
+- [x] [regular verbs](Common_Verbs_ar_er_ir.md): 
 - [x] [Accentos](acentos.md)
 - [ ] Substantives: 
     - [x] [Nature:](Nature.md)
@@ -19,10 +16,10 @@
     - [x] [Food](food.md)
     - [x] [House:](House.md) 
     - [x] [days of the week.md](days_of_the_week.md)
-    - [x] [Colors](<colors done.md>)
+    - [x] [Colors](Colors.md)
     - [x] [Body:](Body.md)
     - [x] [Animals](animals.md)
-    - [x] [kitchen](kitcken.md)
+    - [x] [kitchen](Kitchen.md)
     - [x] [People](people.md)
     - [ ] [Clothes: ](Clothes.md)
     - [ ] [Transportation: ](Transportation.md)
@@ -38,6 +35,8 @@
 - [x] [Prepositions](Prepositions.md): 
 - [>>] [Simple_Past:](Simple_Past.md)
 - [>>] [Simple_Future:](Simple_Future.md)
+- [>>] [Present_Perfect:](Present_Perfect.md)
+- [>>] [Future_Continuous:](Future_Continuous.md)
 - [>>] [Modifiers: ](Modifiers.md)
 - [ ] [Conjunctions: and, or, if, but, so, that](Conjunctions.md)
 - [x] [Possessives](possessives.md): my, your, their
@@ -48,22 +47,22 @@
 - [ ] [Verbs (and auxiliaries):](Verbs.md) 
 
 
----
-Mising
 
-Irregular Verbs
-Imperative / Commands
-Conditionals
-Comparatives & Superlatives
+### Pending:
 
-Present Progressive
-Quantifiers
-Exclamations
+* Irregular Verbs
+* Imperative / Commands
+* Conditionals
+* Comparatives & Superlatives
 
-Subjunctive (basic)
-Numbers as Ordinals
-Passive Voice
-Reported Speech
+* Present Progressive
+* Quantifiers
+* Exclamations
+
+* Subjunctive (basic)
+* Numbers as Ordinals
+* Passive Voice
+* Reported Speech
 
 
 ## [x] Module 1 pronunciation
