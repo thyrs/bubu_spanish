@@ -51,19 +51,19 @@ table
 
 ```
 Hay una mesa en el cuarto
-ay u-na me-sa en el kwar-to
+ai u-na me-sa en el kwar-to
 There is a table in the room
 ```
 
 ```
 Hay un baño en la casa
-ay un ba-nyo en la ka-sa
+ai un ba-nyo en la ka-sa
 There is a bathroom in the house
 ```
 
 ```
 Hay una llave en la mesa
-ay u-na jja-be en la me-sa
+ai u-na jja-be en la me-sa
 There is a key on the table
 ```
 

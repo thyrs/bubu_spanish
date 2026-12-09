@@ -162,7 +162,7 @@ to cook
 
 ```
 Yo trabajé ayer
-jjo tra-ba-he a-jer
+jjo tra-ba-he a-jjer
 I worked yesterday
 ```
 
@@ -224,25 +224,25 @@ He arrived early
 
 ```
 ¿Trabajaste hoy?
-tra-ba-has-te oi
+tra-ba-has-te oi ??
 Did you work today?
 ```
 
 ```
 ¿Comiste algo?
-ko-mis-te al-go
+ko-mis-te al-go ??
 Did you eat something?
 ```
 
 ```
 ¿Fuiste al doctor?
-fwis-te al dok-tor
+fwis-te al dok-tor ??
 Did you go to the doctor?
 ```
 
 ```
 ¿A qué hora llegaste?
-a ke o-ra jje-gas-te
+a ke o-ra jje-gas-te ???
 What time did you arrive?
 ```
 
@@ -252,25 +252,25 @@ What time did you arrive?
 
 ```
 No trabajé hoy
-no tra-ba-he oi
+no tra-ba-he oi 
 I didn't work today
 ```
 
 ```
 No comí nada
-no ko-mi na-da
+no ko-mi na-da 
 I didn't eat anything
 ```
 
 ```
 No fui al trabajo
-no fwi al tra-ba-ho
+no fwi al tra-ba-ho 
 I didn't go to work
 ```
 
 ```
 No hablé con nadie
-no a-ble kon na-die
+no a-ble kon na-die 
 I didn't talk to anyone
 ```
 
@@ -379,7 +379,7 @@ Choose the correct past tense verb: **trabajé / comió / fuiste / llegó / habl
 
 > These words tell people **when** something happened — super useful at work! 🇨🇷
 
-
+```
 | Word             | Pronunciation        | Meaning      |
 | ---------------- | -------------------- | ------------ |
 | ayer             | a-jjer               | yesterday    |
@@ -391,7 +391,7 @@ Choose the correct past tense verb: **trabajé / comió / fuiste / llegó / habl
 | ya               | jja                  | already      |
 | temprano         | tem-pra-no           | early        |
 | tarde            | tar-de               | late         |
-
+```
 
 ---
 

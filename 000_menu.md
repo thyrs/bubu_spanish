@@ -17,7 +17,7 @@
     - [ ] [Travel:](Travel.md) 
     - [ ] [Objects: ](Object.md)
     - [x] [Food](food.md)
-    - [>>>] [House:](House.md) 
+    - [x] [House:](House.md) 
     - [x] [days of the week.md](days_of_the_week.md)
     - [x] [Colors](<colors done.md>)
     - [x] [Body:](Body.md)
