@@ -28,7 +28,7 @@ I eat bread
 2. Chewa-style pronunciation, syllables split with `-`
 3. English meaning
 
-Follow the reference lessons: [animals.md](../animals.md) (vocabulary) and [Simple_Past.md](../Simple_Past.md) (grammar).
+Follow the reference lessons: [animals.md](animals.md) (vocabulary) and [Simple_Past.md](Simple_Past.md) (grammar).
 
 Lesson structure:
 
@@ -64,5 +64,5 @@ Questions end with `??` on the pronunciation line.
 ## Files and progress tracking
 
 - Name lesson files in `Title_Case_With_Underscores.md` (e.g. `Present_Perfect.md`): no spaces, no typos.
-- After creating a lesson, add it to [000_menu.md](../000_menu.md) (the course index).
-- `[>>]` marks the next lesson to share with the student. Use it in [000_pending.md](../000_pending.md) and [000_menu.md](../000_menu.md). `[x]` = done, `[ ]` = not yet.
+- After creating a lesson, add it to [000_menu.md](000_menu.md) (the course index).
+- `[>>]` marks the next lesson to share with the student. Use it in [000_menu.md](000_menu.md). `[x]` = done, `[ ]` = not yet.

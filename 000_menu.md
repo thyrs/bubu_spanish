@@ -33,8 +33,8 @@
     - [ ] [Profanity: ](Profanity.md)
 - [x] [Time_and_clock](Time_and_clock.md): 
 - [x] [Prepositions](Prepositions.md): 
-- [>>] [Simple_Past:](Simple_Past.md)
-- [>>] [Simple_Future:](Simple_Future.md)
+- [x] [Simple_Past:](Simple_Past.md)
+- [x] [Simple_Future:](Simple_Future.md)
 - [>>] [Present_Perfect:](Present_Perfect.md)
 - [>>] [Future_Continuous:](Future_Continuous.md)
 - [>>] [Modifiers: ](Modifiers.md)
