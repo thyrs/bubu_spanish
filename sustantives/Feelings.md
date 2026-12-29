@@ -1,4 +1,4 @@
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 
 # 😊 Lesson: Feelings (Los Sentimientos)
@@ -291,4 +291,4 @@ I feel love
 > Practice saying them out loud right now — how do you feel today? **¿Cómo estás?** 🚀
 > When you finish the exercises, tell me and we go to the **next lesson! 🚀**
 
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)

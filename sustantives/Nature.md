@@ -1,4 +1,4 @@
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 
 # 🌿 Lesson: Nature (La Naturaleza) — Fire, Light & Sun
@@ -321,4 +321,4 @@ There is a lot of rain
 > 💪 **You need this! The Costa Rica sun is no joke — knowing these words will help you every single day at work and outside!**
 > When you finish the exercises, tell me and we go to the **next lesson! 🚀**
 
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)

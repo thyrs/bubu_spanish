@@ -1,4 +1,4 @@
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 # 🏃‍♀️ Lesson: Verbs and Helper Words (Los Verbos y Auxiliares)
 

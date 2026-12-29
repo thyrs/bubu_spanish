@@ -1,4 +1,4 @@
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 I can see the Animals lesson format clearly! Let me create the **Simple Future** lesson following the exact same structure and style. 🚀
 

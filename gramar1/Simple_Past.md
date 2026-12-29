@@ -1,10 +1,10 @@
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 Here's your **Simple Past** lesson, following the exact same format as your Animals lesson! 💪
 
 ---
 
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 # ⏪ Lesson: Simple Past (El Pasado Simple)
 

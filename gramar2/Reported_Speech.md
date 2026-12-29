@@ -1,4 +1,4 @@
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 # 💬 Lesson: Reported Speech (El Estilo Indirecto)
 

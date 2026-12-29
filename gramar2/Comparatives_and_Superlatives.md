@@ -1,4 +1,4 @@
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 # 🏆 Lesson: Comparatives and Superlatives (Comparativos y Superlativos)
 

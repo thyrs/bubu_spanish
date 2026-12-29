@@ -1,4 +1,4 @@
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 # 🍳 Kitchen Spanish Lesson - La Cocina!
 

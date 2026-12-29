@@ -1,4 +1,4 @@
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 # 🔢 Lesson: Numbers 100 to 1 Million (Los Números de 100 a 1 Millón)
 

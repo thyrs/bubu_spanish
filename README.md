@@ -25,11 +25,12 @@ Lessons focus on vocabulary and whole phrases you can use at work, with exercise
 | File / folder                      | What it is                                         |
 | ---------------------------------- | -------------------------------------------------- |
 | [000_menu.md](000_menu.md)         | Course index and progress                          |
-| [000_pending.md](000_pending.md)   | Topics waiting to be shared or written             |
 | [000_reading.md](000_reading.md)   | Reading practice (songs and texts)                 |
-| [.claude/CLAUDE.md](.claude/CLAUDE.md) | Instructions Claude follows to write lessons |
+| [AGENTS.md](AGENTS.md)             | Instructions Claude follows to write lessons |
 | [pronunciation/](pronunciation/)   | Module 1: Spanish letters and their sounds         |
-| `*.md`                             | Module 2: grammar and vocabulary lessons           |
+| [sustantives/](sustantives/)       | Module 2: vocabulary by topic                      |
+| [gramar1/](gramar1/)               | Module 2: basic grammar                            |
+| [gramar2/](gramar2/)               | Module 2: more grammar, after the basics           |
 
 ## Progress markers
 

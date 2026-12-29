@@ -1,4 +1,4 @@
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 
 # 🏠 Lesson: The House (La Casa)
@@ -262,6 +262,6 @@ The floor is clean
 > Practice saying **¿Dónde está el baño?** out loud right now! 🚀
 > When you finish the exercises, tell me and we go to the **next lesson! 🚀**
 
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 

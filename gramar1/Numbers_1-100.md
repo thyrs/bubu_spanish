@@ -1,5 +1,5 @@
 
-[Main menu ↩](000_menu.md)
+[Main menu ↩](../000_menu.md)
 
 # numbers
 
