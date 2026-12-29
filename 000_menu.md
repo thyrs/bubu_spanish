@@ -35,8 +35,8 @@
 - [x] [Prepositions](Prepositions.md): 
 - [x] [Simple_Past:](Simple_Past.md)
 - [x] [Simple_Future:](Simple_Future.md)
-- [>>] [Present_Perfect:](Present_Perfect.md)
-- [>>] [Future_Continuous:](Future_Continuous.md)
+- [x] [Present_Perfect:](Present_Perfect.md)
+- [x] [Future_Continuous:](Future_Continuous.md)
 - [>>] [Modifiers: ](Modifiers.md)
 - [ ] [Conjunctions: and, or, if, but, so, that](Conjunctions.md)
 - [x] [Possessives](possessives.md): my, your, their
@@ -48,21 +48,19 @@
 
 
 
-### Pending:
+### More grammar (after the basics)
 
-* Irregular Verbs
-* Imperative / Commands
-* Conditionals
-* Comparatives & Superlatives
-
-* Present Progressive
-* Quantifiers
-* Exclamations
-
-* Subjunctive (basic)
-* Numbers as Ordinals
-* Passive Voice
-* Reported Speech
+- [ ] [Present_Progressive](Present_Progressive.md): I am working
+- [ ] [Irregular_Verbs](Irregular_Verbs.md): I have, I go, I can
+- [ ] [Imperative_Commands](Imperative_Commands.md): come, wait, clean the table
+- [ ] [Quantifiers](Quantifiers.md): many, few, some, nothing
+- [ ] [Comparatives_and_Superlatives](Comparatives_and_Superlatives.md): cheaper, better, the best
+- [ ] [Ordinal_Numbers](Ordinal_Numbers.md): first, second, third
+- [ ] [Exclamations](Exclamations.md): help!, how nice!, pura vida!
+- [ ] [Conditionals](Conditionals.md): if..., I would like
+- [ ] [Subjunctive_Basic](Subjunctive_Basic.md): I want you to..., I hope that...
+- [ ] [Reported_Speech](Reported_Speech.md): she says that...
+- [ ] [Passive_Voice](Passive_Voice.md): for rent, staff wanted
 
 
 ## [x] Module 1 pronunciation
