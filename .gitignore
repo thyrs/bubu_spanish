@@ -1,2 +1,28 @@
 # https://github.com/thyrs/bubu_spanish
 
+# Raw files to process
+inputs/*
+!inputs/.gitkeep
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# System, editor and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
+
+# Local agent settings
+.claude/settings.local.json
+
+# Code
+node_modules/
+.venv/
+__pycache__/

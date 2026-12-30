@@ -25,8 +25,11 @@ Lessons focus on vocabulary and whole phrases you can use at work, with exercise
 | File / folder                      | What it is                                         |
 | ---------------------------------- | -------------------------------------------------- |
 | [000_menu.md](000_menu.md)         | Course index and progress                          |
-| [000_reading.md](000_reading.md)   | Reading practice (songs and texts)                 |
-| [AGENTS.md](AGENTS.md)             | Instructions Claude follows to write lessons |
+| [reading_practice.md](reading_practice.md) | Reading practice (songs and texts)                 |
+| [AGENTS.md](AGENTS.md)             | Project profile and rules for AI agents, including the lesson format |
+| [pendings.md](pendings.md)         | Tasks, decisions and dates                         |
+| [issues.md](issues.md)             | Mistakes and improvements to the lessons           |
+| `inputs/`                          | Raw files for the agent to process. Not saved in git |
 | [pronunciation/](pronunciation/)   | Module 1: Spanish letters and their sounds         |
 | [sustantives/](sustantives/)       | Module 2: vocabulary by topic                      |
 | [gramar1/](gramar1/)               | Module 2: basic grammar                            |
@@ -37,3 +40,9 @@ Lessons focus on vocabulary and whole phrases you can use at work, with exercise
 - `[x]` done
 - `[>>]` next lesson to share with the student
 - `[ ]` not started yet
+
+## Working with an agent
+
+- Give a topic to get a new lesson: **"Write a lesson about the bank."**
+- Ask **"What is pending?"** to see what waits on you and what the agent can do.
+- Tick `[x]` under "Agent needs your OK" in [pendings.md](pendings.md) to approve something.

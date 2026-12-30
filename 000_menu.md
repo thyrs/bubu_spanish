@@ -45,6 +45,7 @@
 - [ ] [Interjections: hello, goodbye, oh!](gramar1/Interjections.md)
 - [ ] [Articles: the](gramar1/Articles.md)
 - [ ] [Verbs (and auxiliaries):](gramar1/Verbs.md) 
+- [ ] [Auxiliaries](gramar1/Auxiliaries.md): can, could, must, have to, want, need, do/does
 
 
 
